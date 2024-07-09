@@ -24,6 +24,10 @@ https://cs.android.com/android/platform/superproject/+/master:packages/apps/Sett
 
 ## 2.0
 
+https://cs.android.com/android/platform/superproject/+/master:packages/apps/Settings/src/com/android/settings/password/ChooseLockGeneric.java;l=888?q=getIntentForUnlockMethod&ss=android%2Fplatform%2Fsuperproject
+
+
+
 https://cs.android.com/android/platform/superproject/+/master:packages/apps/Settings/src/com/android/settings/password/ScreenLockType.java?q=SWIPE&ss=android%2Fplatform%2Fsuperproject
 
 ![image](https://github.com/ChigorGomes/Hands-On-Android/assets/33371637/2e1bde2c-9e19-4954-9577-c083057e8317)
