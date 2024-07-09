@@ -7,4 +7,4 @@ Ao ler alguns métodos nesse arquivo, identificamos este que parece estar verifi
 ![image](https://github.com/ChigorGomes/Hands-On-Android/assets/33371637/f84d0fba-c3d1-44e3-aaed-ba06e81dc815)
 
 ## Participações:
-- Enzo: aplicou a busca, identificou os possíveis métodos e escreveu o relatório.
+- Enzo: aplicou a busca, identificou os possíveis métodos e escreveu o relatório da atividade.
