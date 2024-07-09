@@ -24,6 +24,8 @@ https://cs.android.com/android/platform/superproject/+/master:packages/apps/Sett
 
 2.0
 
+https://cs.android.com/android/platform/superproject/+/master:packages/apps/Settings/src/com/android/settings/password/ChooseLockGenericController.java?q=unlock_set_unlock_pattern_title&ss=android%2Fplatform%2Fsuperproject
+
 https://cs.android.com/android/platform/superproject/+/master:packages/apps/Settings/res/xml/setup_security_settings_picker.xml?q=unlock_set_unlock_pattern_title&ss=android%2Fplatform%2Fsuperproject
 
 https://cs.android.com/android/platform/superproject/+/master:packages/apps/Settings/res/xml/security_settings_picker.xml?q=unlock_set_unlock_pattern_title&ss=android%2Fplatform%2Fsuperproject
@@ -33,6 +35,13 @@ https://cs.android.com/android/platform/superproject/+/master:packages/apps/Sett
 
 2.1
 
-https://cs.android.com/android/platform/superproject/+/master:packages/apps/Settings/src/com/android/settings/password/ChooseLockGenericController.java?q=unlock_set_unlock_pattern_title&ss=android%2Fplatform%2Fsuperproject
-
 Arquivo que define a estrutura: https://cs.android.com/android/platform/superproject/+/master:packages/apps/Settings/src/com/android/settings/password/ScreenLockType.java
+
+4
+-Define o comportamento do grid:
+https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/packages/SystemUI/src/com/android/keyguard/KeyguardPatternView.java?q=PatternView
+
+-Verifica se está correto
+https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/packages/SystemUI/src/com/android/keyguard/KeyguardPatternViewController.java
+
+![image](https://github.com/ChigorGomes/Hands-On-Android/assets/33371637/ee888330-546d-4186-af4a-f35899a7d338)
