@@ -1,6 +1,6 @@
 ## Busca:
 
-Inicialmente foi testado algumas possíveis palavras chaves até identificarmos a mais aceitável que foi: _"PatternView"_, com isso, obtivemos como respostas alguns arquivos que faziam referência a esse termo, em específico o _KeyguardPatternViewController.java_.
+Inicialmente foram testadas algumas possíveis palavras chaves até identificarmos a mais aceitável que foi: _"PatternView"_, com isso, obtivemos como respostas alguns arquivos que faziam referência a esse termo, em específico o _KeyguardPatternViewController.java_.
 
 Ao ler alguns métodos nesse arquivo, identificamos este que parece estar verificando se o padrão inserido está correto ou não:
 
