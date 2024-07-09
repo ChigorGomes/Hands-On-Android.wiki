@@ -38,6 +38,7 @@ https://cs.android.com/android/platform/superproject/+/master:packages/apps/Sett
 Arquivo que define a estrutura: https://cs.android.com/android/platform/superproject/+/master:packages/apps/Settings/src/com/android/settings/password/ScreenLockType.java
 
 4
+
 -Define o comportamento do grid:
 https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/packages/SystemUI/src/com/android/keyguard/KeyguardPatternView.java?q=PatternView
 
