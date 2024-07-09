@@ -1,3 +1,4 @@
+1.1:
 Controller:
 https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/packages/SystemUI/src/com/android/keyguard/KeyguardPatternViewController.java?q=keyguard_enter_your_pattern
 
@@ -20,21 +21,17 @@ Codigo fonte:
 https://cs.android.com/android/platform/superproject/+/master:packages/apps/Settings/src/com/android/settings/password/ChooseLockGeneric.java?q=%22lock_settings_picker_update_lock_title%22
 
 
-
-
-
 2.0
 
 https://cs.android.com/android/platform/superproject/+/master:packages/apps/Settings/res/xml/setup_security_settings_picker.xml?q=unlock_set_unlock_pattern_title&ss=android%2Fplatform%2Fsuperproject
 
 https://cs.android.com/android/platform/superproject/+/master:packages/apps/Settings/res/xml/security_settings_picker.xml?q=unlock_set_unlock_pattern_title&ss=android%2Fplatform%2Fsuperproject
 
+Classe que controla tela de configuração:
+https://cs.android.com/android/platform/superproject/+/master:packages/apps/Settings/src/com/android/settings/password/ChooseLockPattern.java?q=lockpassword_choose_your_pattern_header&ss=android%2Fplatform%2Fsuperproject
 
 2.1
 
 https://cs.android.com/android/platform/superproject/+/master:packages/apps/Settings/src/com/android/settings/password/ChooseLockGenericController.java?q=unlock_set_unlock_pattern_title&ss=android%2Fplatform%2Fsuperproject
+
 Arquivo que define a estrutura: https://cs.android.com/android/platform/superproject/+/master:packages/apps/Settings/src/com/android/settings/password/ScreenLockType.java
-
-
-Classe que controla tela de configuração:
-https://cs.android.com/android/platform/superproject/+/master:packages/apps/Settings/src/com/android/settings/password/ChooseLockPattern.java?q=lockpassword_choose_your_pattern_header&ss=android%2Fplatform%2Fsuperproject
