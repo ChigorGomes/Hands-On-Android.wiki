@@ -1,4 +1,4 @@
-#Bem-vindo ao Wiki da Equipe 01 !!
+# Bem-vindo ao Wiki da Equipe 01 !!
 
 ## Descrição de como foi encontrado o arquivo que guarda a string "Enter your pattern"
 Para encontrar o arquivo que guarda a string foi utilizada a seguinte query: `Enter your pattern" AND file:strings.xml case:yes`
