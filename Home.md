@@ -1,6 +1,6 @@
 # Bem-vindo ao Wiki da Equipe 01 !!
 
-# 1.1‐ Encontrar o código fonte da tela de desbloqueio
+# [1.1‐ Encontrar o código fonte da tela de desbloqueio](https://github.com/ChigorGomes/Hands-On-Android/wiki/1.1%E2%80%90-Encontrar-o-c%C3%B3digo-fonte-da-tela-de-desbloqueio)
 
 ## Descrição de como foi encontrado o arquivo que guarda a string "Enter your pattern"
 Para encontrar o arquivo que guarda a string foi utilizada a seguinte query: `Enter your pattern" AND file:strings.xml case:yes`
