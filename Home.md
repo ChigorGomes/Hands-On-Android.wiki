@@ -16,3 +16,7 @@ Laura - Encontrou a source que referenciava o arquivo string.xml, encontrou a re
 Enzo - Encontrou o arquivo que fazia uso da tag para a view e também o controller;
 
 Cicero - Refinou as buscas usando a tag para que fosse possível identificar mais rapidamente os arquivos importantes.
+
+
+
+
