@@ -19,6 +19,8 @@ Enzo - Encontrou o arquivo que fazia uso da tag para a view e também o controll
 
 Cicero - Refinou as buscas usando a tag para que fosse possível identificar mais rapidamente os arquivos importantes.
 
+# [1.2‐ Encontre o codigo fonte da tela de configurações de desbloqueio](https://github.com/ChigorGomes/Hands-On-Android/wiki/1.2%E2%80%90-Encontre-o-codigo-fonte-da-tela-de-configura%C3%A7%C3%B5es-de-desbloqueio)
+
 ### String.xml:
 Para encontrar o arquivo que continha a string "Choose a new scren lock" nós usamos a mesma abordagem da primeira usamos a busca por um elemento que podia ser usado como id da tela, nesse caso a própria string, com isso nossos resultados foram bastante filtrados:
 ![image](https://github.com/ChigorGomes/Hands-On-Android/assets/33371637/4984e1f4-5550-47c8-ae8f-a83040e735f4)
