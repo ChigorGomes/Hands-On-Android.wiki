@@ -1,5 +1,7 @@
 # Bem-vindo ao Wiki da Equipe 01 !!
 
+# 1.1‐ Encontrar o código fonte da tela de desbloqueio
+
 ## Descrição de como foi encontrado o arquivo que guarda a string "Enter your pattern"
 Para encontrar o arquivo que guarda a string foi utilizada a seguinte query: `Enter your pattern" AND file:strings.xml case:yes`
 A partir do retorno da query foram filtrados arquivos que tinham o path relacionados ao sistema operacional e que continham strings comuns de serem utilizadas em telas de bloqueio.
